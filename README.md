@@ -1,1 +1,1 @@
-# QuakeDataPipeline
+# quake-data-pipeline
